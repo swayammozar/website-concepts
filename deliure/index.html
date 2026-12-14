@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deliure — Cakes, Pastries &amp; Desserts · Mumbai</title>
+<meta name="description" content="Deliure patisserie: cakes, pastries, desserts, chocolates and hampers, made fresh across 17 outlets in Mumbai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='30' fill='%23D8B06A' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 40 40"><path d="M20 34c0-8 0-15 0-22M20 22c-4-1-8-4-9-9 5 0 8 3 9 9zm0 0c4-1 8-4 9-9-5 0-8 3-9 9zM20 14c-2-2-3-5-2-8 3 2 3 5 2 8zm0 0c2-2 3-5 2-8-3 2-3 5-2 8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true">
+  <svg class="loader__sprig"><use href="#sprig"/></svg>
+  <div class="loader__word">DELIURE</div>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="brand" aria-label="Deliure home"><svg><use href="#sprig"/></svg><span>DELIURE</span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#strawberry">Strawberry</a><a href="#christmas">Christmas</a><a href="#menu">Menu</a><a href="#hampers">Hampers</a><a href="#outlets">Outlets</a>
+  </nav>
+  <a class="btn btn--gold btn--sm" href="https://link.zomato.com/xqzv/z6997do8?city_id=3&amp;service_type=delivery&amp;category_id=BAKERY&amp;source=qr_marketing" target="_blank" rel="noopener">Order online</a>
+</header>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main id="top">
+  <!-- 1. Hero: lift the cloche, the cheesecake gets its coulis -->
+  <section class="hero" data-hero>
+    <div class="hero__stage">
+      <div class="arch" aria-hidden="true"><canvas class="seq" data-seq="pour"></canvas><div class="arch__glow"></div></div>
+      <div class="hero__intro">
+        <p class="eyebrow">Patisserie &amp; café · Mumbai</p>
+        <h1 class="word">DELIURE</h1>
+        <p class="script">Deliciously Urs!</p>
+        <p class="hero__lede">Cakes, pastries, desserts and chocolates, across Mumbai.</p>
+      </div>
+      <div class="beat beat--l" data-beat="0.30,0.52"><span class="script">Strawberry season</span><b>is here.</b></div>
+      <div class="beat beat--r" data-beat="0.50,0.72"><span class="kicker">01</span><b>Baked-cheese base,</b><span>creamy and slow-set.</span></div>
+      <div class="beat beat--l" data-beat="0.70,0.88"><span class="kicker">02</span><b>Strawberry coulis,</b><span>poured by hand.</span></div>
+      <div class="beat beat--r" data-beat="0.86,1.01"><span class="kicker">03</span><b>One perfect berry.</b><a class="link" href="#strawberry">See the strawberry menu <svg><use href="#arrow"/></svg></a></div>
+      <div class="cue" aria-hidden="true"><span>Scroll to lift the cloche</span><i></i></div>
+    </div>
+  </section>
+
+  <!-- 2. Statement -->
+  <section class="statement">
+    <div class="wrap">
+      <p class="statement__text rv-words">Cakes, pastries, desserts, chocolates, food and shakes. <em>Seventeen outlets</em> across Mumbai, one very sweet obsession.</p>
+      <ul class="stats">
+        <li><b data-count="17">17</b><span>outlets across Mumbai</span></li>
+        <li><b>8</b><span>menus, from cakes to milkshakes</span></li>
+        <li><b>137K</b><span>people follow the bake on Instagram</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Strawberry menu: pinned horizontal track -->
+  <section class="berry" id="strawberry">
+    <div class="berry__pin">
+      <div class="berry__head">
+        <p class="eyebrow">Limited season</p>
+        <h2 class="h2"><span class="script script--red">Strawberry</span> specials</h2>
+        <p class="muted">Fresh berries, only while the season lasts. Available at every outlet and for delivery.</p>
+      </div>
+      <div class="track">
+        <article class="dish"><div class="dish__img"><img src="assets/menu/globe.webp" alt="Strawberry Globe Dessert in a glass bowl, layered cream and strawberry, topped with fresh strawberries"></div><h3>Strawberry Globe Dessert</h3><p>One globe, berry many reasons to love: layers of cream, compote and a crown of fresh strawberries.</p></article>
+        <article class="dish"><div class="dish__img"><img src="assets/menu/cheesecake.webp" alt="Baked strawberry cheesecake with glossy coulis"></div><h3>Strawberry Cheesecake</h3><p>Baked cheesecake under a glossy hand-poured strawberry coulis.</p></article>
+        <article class="dish"><div class="dish__img"><img src="assets/menu/sansebastian.webp" alt="Strawberry San Sebastian cheesecake heaped with diced strawberries and meringue kisses"></div><h3>Strawberry San Sebastian</h3><p>Burnt Basque-style cheesecake, heaped with diced berries and meringue kisses.</p></article>
+        <article class="dish"><div class="dish__img"><img src="assets/menu/trifle.webp" alt="Strawberry trifle with custard and whipped cream peaks"></div><h3>Strawberry Trifle</h3><p>Sponge, strawberry, silky custard and cream, piped into soft peaks.</p></article>
+        <article class="dish"><div class="dish__img"><img src="assets/menu/crepe.webp" alt="Strawberry crepe in a tray with strawberry drizzle and cream"></div><h3>Strawberry Crêpe</h3><p>Soft crêpes, strawberry cream and a drizzle of coulis, baked in the tray.</p></article>
+        <article class="dish"><div class="dish__img"><img src="assets/menu/pistachio.webp" alt="Strawberry and pistachio pastry held in hand"></div><h3>Strawberry &amp; Pistachio</h3><p>Buttery pastry, whipped cream, sliced strawberries and crushed pistachio.</p></article>
+        <article class="dish dish--end"><div class="dish__img"><img src="assets/menu/spread.webp" alt="A table of Deliure strawberry cakes and desserts"></div><h3>And the whole table.</h3><p>Ask at your nearest outlet for today's strawberry cakes.</p><a class="btn btn--line" href="#outlets">Find an outlet</a></article>
+      </div>
+      <div class="berry__bar"><i></i></div>
+    </div>
+  </section>
+
+  <!-- 4. Christmas: scroll-scrubbed chocolate → cashews → oven -->
+  <section class="xmas" id="christmas" data-xmas>
+    <div class="xmas__stage">
+      <canvas class="xmas__bg seq" aria-hidden="true"></canvas>
+      <div class="xmas__frame" aria-hidden="true"><canvas class="seq"></canvas></div>
+      <div class="xbeat" data-beat="0,0.13"><span class="script">The season</span><b>is almost here.</b></div>
+      <div class="xbeat" data-beat="0.13,0.36"><span class="kicker">Rich</span><b>Melted chocolate,</b><span>folded through the batter.</span></div>
+      <div class="xbeat" data-beat="0.36,0.63"><span class="kicker">Generous</span><b>Golden cashews,</b><span>by the handful.</span></div>
+      <div class="xbeat" data-beat="0.63,0.88"><span class="kicker">Patient</span><b>Baked low and slow,</b><span>until the whole kitchen smells of Christmas.</span></div>
+      <div class="xbeat xbeat--end" data-beat="0.88,1.01"><span class="script">Christmas</span><b>Plum Cake</b><span>No Christmas is complete without a slice.</span><a class="btn btn--gold" href="https://link.zomato.com/xqzv/z6997do8?city_id=3&amp;service_type=delivery&amp;category_id=BAKERY&amp;source=qr_marketing" target="_blank" rel="noopener">Order for delivery</a></div>
+    </div>
+  </section>
+
+  <!-- 5. What we make (3D sweets float around) -->
+  <section class="make" id="menu" data-sweets>
+    <div class="wrap">
+      <p class="eyebrow center">The Deliure counter</p>
+      <h2 class="h2 center">Something for every <em>craving.</em></h2>
+      <ol class="cats">
+        <li><span>01</span>Cakes<i>Cheesecakes, celebration &amp; plum cakes</i></li>
+        <li><span>02</span>Pastries<i>Slices &amp; tarts</i></li>
+        <li><span>03</span>Desserts<i>Globes, trifles, crêpes</i></li>
+        <li><span>04</span>Chocolates<i>Treats &amp; gift boxes</i></li>
+        <li><span>05</span>Food<i>The Eatrium kitchen</i></li>
+        <li><span>06</span>Snacks<i>Quick bites</i></li>
+        <li><span>07</span>Juices<i>Fresh &amp; chilled</i></li>
+        <li><span>08</span>Milkshakes<i>Thick &amp; creamy</i></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. Reels -->
+  <section class="reels">
+    <div class="wrap">
+      <div class="reels__head">
+        <div><p class="eyebrow">Straight from our kitchen</p><h2 class="h2">Made to be <em>filmed,</em> and eaten.</h2></div>
+        <a class="btn btn--line" href="https://www.instagram.com/deliureandtheeatrium/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> @deliureandtheeatrium</a>
+      </div>
+    </div>
+    <div class="reels__row">
+      <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/studio.webp" data-src="assets/clips/studio.mp4"></video><figcaption>The strawberry line-up</figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/tasting.webp" data-src="assets/clips/tasting.mp4"></video><figcaption>Have you tried these yet?</figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/jelly.webp" data-src="assets/clips/jelly.mp4"></video><figcaption>San Sebastian, berry heavy</figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/globe.webp" data-src="assets/clips/globe.mp4"></video><figcaption>The Globe, up close</figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/order.webp" data-src="assets/clips/order.mp4"></video><figcaption>What to order?</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 7. Hampers (3D box opens) -->
+  <section class="hamper" id="hampers" data-hamper>
+    <div class="hamper__stage">
+      <div class="wrap hamper__in">
+        <div class="hamper__copy">
+          <p class="eyebrow">Gifting</p>
+          <h2 class="h2">Hampers, <em>wrapped in gold.</em></h2>
+          <p class="muted">Chocolates, cakes and treats, boxed for Diwali, Christmas and every celebration in between. Ask at any outlet.</p>
+          <ul class="ticks"><li>Diwali &amp; Christmas hampers</li><li>Celebration cakes</li><li>Chocolate gift boxes</li></ul>
+          <a class="btn btn--gold" href="#outlets">Ask at an outlet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Outlets -->
+  <section class="outlets" id="outlets">
+    <div class="wrap">
+      <p class="eyebrow center">Find us</p>
+      <h2 class="h2 center"><span class="big">17</span> outlets across Mumbai.</h2>
+      <p class="muted center">From Colaba to Mulund. Tap a neighbourhood for directions.</p>
+      <ul class="areas"></ul>
+      <div class="order">
+        <div><span class="script">Craving now?</span><b>Delivered to your door.</b></div>
+        <a class="btn btn--gold btn--lg" href="https://link.zomato.com/xqzv/z6997do8?city_id=3&amp;service_type=delivery&amp;category_id=BAKERY&amp;source=qr_marketing" target="_blank" rel="noopener">Order on Zomato <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="brand brand--lg"><svg><use href="#sprig"/></svg><span>DELIURE</span></div>
+    <p class="script">Deliciously Urs!</p>
+    <div class="foot__links">
+      <a href="https://www.instagram.com/deliureandtheeatrium/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> Instagram</a>
+      <a href="https://link.zomato.com/xqzv/z6997do8?city_id=3&amp;service_type=delivery&amp;category_id=BAKERY&amp;source=qr_marketing" target="_blank" rel="noopener">Zomato</a>
+      <a href="#outlets">Outlets</a>
+    </div>
+    <p class="foot__note">Concept website for Deliure &amp; The Eatrium. Photography and video © Deliure.</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/bundle.js"></script>
+<script>setTimeout(function(){var l=document.querySelector('.loader');if(l){l.classList.add('done');document.documentElement.classList.add('ready');}},12000);</script>
+<div id="concept-label" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100vw - 24px);display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:rgba(20,18,16,.88);color:#fff;font:500 12px/1.3 system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25);backdrop-filter:blur(6px)"><span>Concept website for Deliure. Not their official site.</span><a href="../" style="color:#ffd36b;text-decoration:underline;white-space:nowrap">All sites</a></div>
+</body>
+</html>

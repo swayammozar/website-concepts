@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tibb's Frankie · Mumbai Ka OG Roll, since 1969</title>
+<meta name="description" content="Tibb's Frankie: Mumbai's original Frankie roll, hot off the tawa since 1969. Watch how it's made, see the menu and find your nearest outlet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;500;600;700&family=Yatra+One&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E3171E'/%3E%3Cpath d='M8 20l48-6v30L8 50z' fill='%23FFE41C'/%3E%3Ctext x='32' y='43' font-family='Arial Black' font-size='26' text-anchor='middle' fill='%231A1410'%3EF%3C/text%3E%3C/svg%3E">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.3l-5.8 4.6L18.2 21 12 17l-6.2 4 2-7.1L2 9.3l7.4-.4z" fill="currentColor"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true">
+  <img class="loader__logo" src="assets/img/logo.webp" alt="">
+  <p class="loader__hi">गरम गरम आ रहा है…</p>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="nav__logo" aria-label="Tibb's Frankie home"><img src="assets/img/logo.webp" alt="Tibb's Frankie, serving since 1969"></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#process">The process</a><a href="#kitchen">Kitchen</a><a href="#menu">Menu</a><a href="#reels">Reels</a><a href="#outlets">Outlets</a>
+  </nav>
+  <a class="btn btn--red btn--sm" href="https://linktr.ee/tibbsfrankiee" target="_blank" rel="noopener">Order now</a>
+</header>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main id="top">
+  <!-- 1. Hero: a wall of their own food footage, one 3D enamel sign -->
+  <section class="hero" data-hero>
+    <div class="hero__wall" aria-hidden="true">
+      <div class="hero__col"><video autoplay muted loop playsinline poster="assets/clips/h-egg.webp" src="assets/clips/h-egg.mp4"></video></div>
+      <div class="hero__col hero__col--main"><video autoplay muted loop playsinline poster="assets/clips/h-paneer.webp" src="assets/clips/h-paneer.mp4"></video></div>
+      <div class="hero__col"><video autoplay muted loop playsinline poster="assets/clips/h-masala.webp" src="assets/clips/h-masala.mp4"></video></div>
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__slot" data-slot="hero" aria-hidden="true"></div>
+    <div class="hero__copy">
+      <p class="since">Serving since 1969</p>
+      <h1 class="hero__title"><span class="sr">Tibb's Frankie: </span><span>MUMBAI KA</span><span>OG ROLL</span></h1>
+      <p class="hi hi--light">दिल है हिंदुस्तानी</p>
+      <p class="hero__lede">Hot off the tawa, rolled by hand, wrapped in red. The roll Mumbai grew up on, since 1969.</p>
+      <div class="hero__cta">
+        <a class="btn btn--red" href="https://linktr.ee/tibbsfrankiee" target="_blank" rel="noopener">Order now <svg><use href="#arrow"/></svg></a>
+        <a class="btn btn--line" href="#process">Watch it made</a>
+      </div>
+    </div>
+    <div class="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__in"></div></div>
+
+  <!-- 2. The process: their split-screen reel, scrubbed as shot (portrait). Shots go from black & white to colour -->
+  <section class="proc" id="process" data-proc>
+    <div class="proc__stage">
+      <div class="proc__head">
+        <p class="eyebrow eyebrow--y">The process</p>
+        <h2 class="paint paint--sm paint--light">WATCH IT <br>GET MADE</h2>
+      </div>
+      <div class="proc__frame">
+        <canvas class="proc__cv" aria-label="Four shots of a Frankie being made, from black and white to full colour"></canvas>
+        <div class="proc__labels" aria-hidden="true">
+          <span data-beat="0.3,1.01">The filling</span><span data-beat="0.36,1.01">Masala &amp; onions</span><span data-beat="0.42,1.01">Rolled by hand</span><span data-beat="0.48,1.01">Egg &amp; roti</span>
+        </div>
+      </div>
+      <div class="proc__caps">
+        <p class="cap" data-beat="0,0.36">Every Frankie starts in <b>black &amp; white…</b></p>
+        <p class="cap" data-beat="0.36,0.7">…then the <b>tawa</b> heats up.</p>
+        <p class="cap" data-beat="0.7,1.01">Full colour. <b>Full flavour.</b></p>
+      </div>
+      <div class="bar" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <!-- 3. Story -->
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="story__head">
+        <p class="eyebrow">Our story</p>
+        <h2 class="paint">SINCE 1969</h2>
+        <p class="hi">एक रोल, एक कहानी</p>
+      </div>
+      <div class="story__grid">
+        <article class="chap chap--txt reveal"><span class="yr">1967</span><h3>A taste of Beirut</h3><p>On a trip to Beirut, Amarjit Singh Tibb tried pita wraps on the street, and came home with an idea that wouldn't let go.</p></article>
+        <article class="chap reveal"><figure class="frame"><img src="assets/img/founders.webp" alt="Black and white portrait of the Tibb family founders" width="800" height="660" loading="lazy"></figure><span class="yr">Feb 1969</span><h3>The first Frankie</h3><p>A year of trials later, curried filling met soft roti, and Mumbai got its first Frankie, made by hand by the Tibb family.</p></article>
+        <article class="chap reveal"><figure class="frame frame--b"><img src="assets/img/car.webp" alt="The founders standing beside their car in an old photograph" width="900" height="517" loading="lazy"></figure><span class="yr">Why "Frankie"?</span><h3>Named by a cricket crowd</h3><p>The story goes that a stadium chanting for West Indies great Frank Worrell gave the roll its name. It stuck.</p></article>
+        <article class="chap reveal"><figure class="frame frame--neon"><img src="assets/img/neon.webp" alt="Lit Tibb's Frankie signboard at night" width="900" height="725" loading="lazy"></figure><span class="yr">Today</span><h3>220+ outlets, same family</h3><p>Now run by the next generation of the Tibb family, rolling across India and in Dubai. Same red wrapper. Same OG taste.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Central kitchen: looping video, steps follow the footage -->
+  <section class="kit" id="kitchen" data-kit>
+    <div class="kit__stage">
+      <div class="kit__txt">
+        <p class="eyebrow eyebrow--y">Inside our central kitchen</p>
+        <h2 class="paint paint--sm paint--light">COOKED IN BIG BATCHES.<br>NEVER IN A HURRY.</h2>
+        <div class="steps">
+          <div class="step" data-beat="0,0.36"><span>01</span><b>Slow-cooked filling</b><p>Masala-rich gravies, stirred low and slow.</p></div>
+          <div class="step" data-beat="0.36,0.76"><span>02</span><b>Golden fried onions</b><p>Folded in by the handful for that sweet, deep flavour.</p></div>
+          <div class="step" data-beat="0.76,1.01"><span>03</span><b>Fresh paneer, by the scoop</b><p>Soft cubes into hot gravy, batch after batch.</p></div>
+        </div>
+      </div>
+      <div class="tv"><div class="tv__in"><video class="kit__v" muted loop playsinline preload="none" poster="assets/clips/v-kitchen.webp" data-src="assets/clips/v-kitchen.mp4" aria-label="Fried onions and paneer going into a pot of gravy"></video></div><div class="tv__bar" aria-hidden="true"><i></i></div></div>
+    </div>
+  </section>
+
+  <!-- 5. Tawa: looping video with a blurred fill drawn from it -->
+  <section class="tawa" id="tawa" data-tawa>
+    <div class="tawa__stage">
+      <canvas class="tawa__bg" width="48" height="64" aria-hidden="true"></canvas>
+      <div class="tawa__frame"><video class="tawa__v" muted loop playsinline preload="none" poster="assets/clips/v-tawa.webp" data-src="assets/clips/v-tawa.mp4" aria-label="Egg poured on a roti, filling ladled and the roti toasting on the tawa"></video><div class="tv__bar" aria-hidden="true"><i></i></div></div>
+      <div class="tawa__caps">
+        <p class="hi hi--light">गरम तवा</p>
+        <div class="big" data-beat="0,0.26"><b>Egg on the roti</b><span>Poured straight onto the tawa.</span></div>
+        <div class="big" data-beat="0.26,0.5"><b>Filling, ladled hot</b><span>Rich, saucy, and generous.</span></div>
+        <div class="big" data-beat="0.5,0.87"><b>Toasted till golden</b><span>That crisp edge you know.</span></div>
+        <div class="big" data-beat="0.87,1.01"><b>Chilli, for the brave</b><span>Ask for extra. We dare you.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Menu -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="menu__head">
+        <p class="eyebrow">The menu</p>
+        <h2 class="paint">KAUNSA KHAOGE?</h2>
+        <p class="muted">Pick your roll. The lineup varies a little by outlet and city.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal"><div class="card__media"><img src="assets/img/poster.webp" alt="Tibb's Frankie poster: a legacy born in 1969" width="720" height="1093" loading="lazy"></div><div class="card__txt"><span class="tag tag--y">The legend</span><h3>The OG Frankie</h3><p>The roll Mumbai grew up on. Still wrapped in red, still made the Tibb's way.</p></div></article>
+        <article class="card reveal"><div class="card__media"><video muted loop playsinline preload="none" poster="assets/clips/h-wrap.webp" data-src="assets/clips/h-wrap.mp4"></video></div><div class="card__txt"><span class="tag tag--g">Hand-rolled</span><h3>Wrapped in red</h3><p>Rolled tight, wrapped hot, handed straight to you.</p></div></article>
+        <article class="card reveal"><div class="card__media"><video muted loop playsinline preload="none" poster="assets/clips/tawa.webp" data-src="assets/clips/tawa.mp4"></video></div><div class="card__txt"><span class="tag tag--b">Made to order</span><h3>Loaded on the tawa</h3><p>Every roll built fresh, in front of you.</p></div></article>
+      </div>
+      <div class="board">
+        <div class="board__col"><h3>Chicken</h3><ul><li>Classic Chicken</li><li>Butter Chicken</li><li>Chilly Chicken</li><li>Chicken Tikka</li><li>Kung Pao Chicken <em>new</em></li></ul></div>
+        <div class="board__col"><h3>Paneer &amp; Veg</h3><ul><li>Classic Veg</li><li>Tawa Paneer</li><li>Chilly Paneer</li><li>Schezwan Paneer</li><li>Kung Pao Paneer <em>new</em></li></ul></div>
+        <div class="board__col"><h3>Tandoori</h3><ul><li>Tandoori Paneer Tikka</li><li>The Tandoori Wraps range</li><li>Mutton Seekh Kebab</li></ul><h3 class="mt">On the side</h3><ul><li>Fries</li><li>Choco Lava</li></ul></div>
+        <div class="board__col board__col--proti"><h3>Proti Roti</h3><p>100% plant-based protein rolls, made with Imagine. Mumbai ka OG roll, gone green.</p><span class="stamp">NEW</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Reels: pinned, scroll moves the strip sideways -->
+  <section class="reels" id="reels" data-reels>
+    <div class="reels__stage">
+      <div class="reels__head wrap">
+        <div><p class="eyebrow eyebrow--y">Straight from our Insta</p><h2 class="paint paint--sm paint--light">GARAM GARAM REELS</h2></div>
+        <a class="btn btn--line" href="https://www.instagram.com/tibbsfrankies/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> @tibbsfrankies</a>
+      </div>
+      <div class="reels__track">
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/r-hand.webp" data-src="assets/clips/r-hand.mp4"></video><figcaption>From the tawa, to your hand</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/since.webp" data-src="assets/clips/since.mp4"></video><figcaption>It was Tibb's.</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/r-crowd.webp" data-src="assets/clips/r-crowd.mp4"></video><figcaption>Crowd's building up</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/r-tandoori.webp" data-src="assets/clips/r-tandoori.mp4"></video><figcaption>Tandoori Wraps, metro tested</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/tawa.webp" data-src="assets/clips/tawa.mp4"></video><figcaption>Straight off the tawa</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/r-mall.webp" data-src="assets/clips/r-mall.mp4"></video><figcaption>Packaging is OG!</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/street.webp" data-src="assets/clips/street.mp4"></video><figcaption>Spicy ya classic?</figcaption></figure>
+        <figure class="reel"><video muted loop playsinline preload="none" poster="assets/clips/diwali.webp" data-src="assets/clips/diwali.mp4"></video><figcaption>Diwali, wrapped with love</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Outlets -->
+  <section class="outlets" id="outlets">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--y">Find us</p>
+      <h2 class="paint paint--light">220+ OUTLETS.<br>ONE OG ROLL.</h2>
+      <p class="outlets__sub">Across India, and in Dubai. Tap a city to find the nearest Tibb's.</p>
+      <div class="cities"></div>
+    </div>
+  </section>
+
+  <!-- 9. Order: the badge spins back in -->
+  <section class="order">
+    <div class="wrap order__in">
+      <div class="ticket reveal">
+        <p class="hi">भूख लगी?</p>
+        <h2 class="paint">BHOOK LAGI?</h2>
+        <p>Find us on Zomato &amp; Swiggy, or walk into your nearest Tibb's.</p>
+        <div class="ticket__cta">
+          <a class="btn btn--red btn--lg" href="https://linktr.ee/tibbsfrankiee" target="_blank" rel="noopener">Order now <svg><use href="#arrow"/></svg></a>
+          <a class="btn btn--line btn--lg" href="https://www.swiggy.com/search?query=tibbs%20frankie" target="_blank" rel="noopener">Find on Swiggy</a>
+        </div>
+      </div>
+      <div class="order__slot" data-slot="order" aria-hidden="true"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="okplease" aria-hidden="true"><span>ROLL</span><span>OK</span><span>PLEASE</span></div>
+    <img class="foot__logo" src="assets/img/logo.webp" alt="Tibb's Frankie, serving since 1969">
+    <p class="hi hi--light">#DilHaiHindustani · #MumbaiKaOGRoll</p>
+    <div class="foot__links">
+      <a href="https://www.instagram.com/tibbsfrankies/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg> Instagram</a>
+      <a href="https://linktr.ee/tibbsfrankiee" target="_blank" rel="noopener">Order links</a>
+      <a href="#outlets">Outlets</a>
+    </div>
+    <p class="foot__note">Concept website for Tibb's Frankie. Photography, video and logo © Tibb's Frankie.</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/bundle.js"></script>
+<script>setTimeout(function(){var l=document.querySelector('.loader');if(l){l.classList.add('done');document.documentElement.classList.add('ready');}},12000);</script>
+<div id="concept-label" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100vw - 24px);display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:rgba(20,18,16,.88);color:#fff;font:500 12px/1.3 system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25);backdrop-filter:blur(6px)"><span>Concept website for Tibb&#x27;s Frankie. Not their official site.</span><a href="../" style="color:#ffd36b;text-decoration:underline;white-space:nowrap">All sites</a></div>
+</body>
+</html>

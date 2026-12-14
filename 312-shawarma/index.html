@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>312 Shawarma House — Cheese Lava Shawarma, Borivali West</title>
+  <meta name="description" content="312 House, Borivali West. Cheese lava chicken shawarma, tikka, fries, hummus and rolls — straight off the spit." />
+  <meta name="theme-color" content="#D7261E" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@800&family=Barlow+Condensed:wght@500;600;700&family=Lilita+One&family=Luckiest+Guy&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="is-loading">
+
+  <!-- Reusable logo -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="spit-icon" viewBox="0 0 120 120">
+      <line x1="18" y1="110" x2="104" y2="8" stroke="#1A0F0A" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="108" cy="5" r="6" fill="none" stroke="#1A0F0A" stroke-width="4"/>
+      <g transform="translate(60 58) rotate(-40)">
+        <path d="M-36,-40 L36,-40 Q44,-40 41,-31 L28,38 Q26,45 19,45 L-19,45 Q-26,45 -28,38 L-41,-31 Q-44,-40 -36,-40Z" fill="#D7261E" stroke="#1A0F0A" stroke-width="4"/>
+        <g fill="none" stroke="#97140D" stroke-width="3.2" stroke-linecap="round">
+          <path d="M-38,-26 q9,5 19,0 t19,0 t19,0 t19,0"/>
+          <path d="M-35,-12 q9,5 17,0 t17,0 t17,0 t17,0"/>
+          <path d="M-32,2 q8,5 16,0 t16,0 t16,0 t16,0"/>
+          <path d="M-29,16 q7,5 14.5,0 t14.5,0 t14.5,0 t14.5,0"/>
+          <path d="M-26,30 q6.5,5 13,0 t13,0 t13,0 t13,0"/>
+        </g>
+        <path d="M-30,-34 L-22,30" stroke="#FF6B4A" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- LOADER -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__spit"><use href="#spit-icon"/></svg>
+      <div class="loader__count"><span data-count>0</span>%</div>
+      <div class="loader__hint">firing up the spit</div>
+    </div>
+    <svg class="loader__wave" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,0 H1440 V40 C1200,120 960,0 720,50 C480,100 240,10 0,70Z" fill="#D7261E"/></svg>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="312 House home">
+      <svg class="nav__spit"><use href="#spit-icon"/></svg>
+      <span class="nav__word" data-outline="logo">312HOUSE</span>
+    </a>
+    <nav class="nav__right">
+      <a class="pill pill--red" href="#menu">Shawarma</a>
+      <button class="pill pill--ghost" data-menu-open aria-expanded="false" aria-controls="overlay">Menu <span class="burger"><i></i><i></i></span></button>
+    </nav>
+  </header>
+
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <ul>
+      <li><a href="#story" data-menu-link>The Roll</a></li>
+      <li><a href="#spit" data-menu-link>The Spit</a></li>
+      <li><a href="#menu" data-menu-link>Menu</a></li>
+      <li><a href="#visit" data-menu-link>Visit</a></li>
+    </ul>
+    <p class="overlay__foot">312 House · Borivali West · Mumbai</p>
+  </div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top" data-stop="hero">
+      <h1 class="hero__title" aria-label="The Shawarma">
+        <span class="hero__the" data-chars data-outline="title">The</span>
+        <span class="hero__word" data-chars data-outline="title">Shawarma</span>
+      </h1>
+      <span class="sticker sticker--a" data-outline="sticker">Cheese<br/>Lava</span>
+      <span class="sticker sticker--b" data-outline="sticker">Off the<br/>spit</span>
+      <div class="hero__brand" data-outline="brand">312 House</div>
+      <p class="hero__copy hero__copy--l">Stacked high, spun slow and shaved hot off the spit — our chicken gets rolled tight in grill-kissed bread with a crust of char on every bite.</p>
+      <p class="hero__copy hero__copy--r">Then we drown it in molten cheese lava. Shawarma, tikka, fries, hummus &amp; rolls — the non-veg house of Borivali West.</p>
+      <div class="hero__scroll"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- STORY (3D roll tumbles through) -->
+    <section class="story" id="story">
+      <div class="panel panel--1" data-stop="s1">
+        <h2 class="story__big" data-split>A new roll<br/>of flavour</h2>
+      </div>
+      <div class="panel panel--2" data-stop="s2">
+        <p class="story__small" data-split>Every roll starts on the spit. Juicy chicken, layered and spun until the edges crackle, then shaved straight into soft, warm bread.</p>
+      </div>
+      <div class="panel panel--3" data-stop="s3">
+        <h2 class="story__big story__big--pattern" data-split>Unwrap<br/>the lava</h2>
+      </div>
+      <div class="panel panel--4" data-stop="s4">
+        <div class="story__icons">
+          <span title="Fire grilled"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3 0-6 1-9z"/></svg></span>
+          <span title="Cheese lava"><svg viewBox="0 0 24 24"><path d="M3 9l13-5 5 5v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm4 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm8 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></span>
+          <span title="Fresh greens"><svg viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zm0 0l8-8"/></svg></span>
+        </div>
+        <p class="story__small" data-split>Rip the paper and you're hit with garlic, smoke and a wave of molten cheese. Loud, messy, and exactly what you came for.</p>
+        <a class="btn btn--yellow" href="#menu">See the menu</a>
+      </div>
+      <div class="panel panel--5" data-stop="s5">
+        <h2 class="story__big story__big--end" data-split>A new standard<br/>of <em>shawarma</em></h2>
+      </div>
+    </section>
+
+    <!-- SPIT -->
+    <section class="spit" id="spit" data-stop="spit">
+      <div class="heater" aria-hidden="true"><div class="heater__grid"></div></div>
+      <div class="embers" aria-hidden="true"></div>
+      <h2 class="spit__title"><span>Straight</span><span>off the spit</span></h2>
+      <ul class="spit__facts">
+        <li><b>Stacked high</b><span>Layer on layer of marinated chicken, built every day.</span></li>
+        <li><b>Spun slow</b><span>Turning in front of the flames until the outside chars.</span></li>
+        <li><b>Shaved to order</b><span>Sliced hot the second you order. Never sitting around.</span></li>
+      </ul>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+      <div class="menu__head" data-stop="menu">
+        <span class="sticker sticker--inline" data-outline="sticker">House favourite</span>
+        <h2 class="menu__title" data-split data-outline="title">Juicy. Cheesy.<br/>Fully <span class="scribble-wrap">loaded<svg class="scribble" viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M6 40 C60 8 120 52 170 22 S260 6 294 30"/></svg></span></h2>
+        <p class="menu__lede">312 House is back and louder than ever. Non-veg only, sauced heavy and served hot — from the cheese lava shawarma all over our Instagram to the seekh on hummus you'll come back for.</p>
+        <a class="btn btn--red" href="https://www.instagram.com/312house0/" target="_blank" rel="noopener">Order now</a>
+      </div>
+
+      <div class="cards">
+        <figure class="card" style="--r:-8deg"><video src="assets/video/pour-spit.mp4" poster="assets/video/pour-spit.jpg" muted loop playsinline preload="metadata" aria-label="Cheese lava poured over shawarma beside the spit"></video><span class="card__tag">Cheese lava</span></figure>
+        <figure class="card" style="--r:5deg"><video src="assets/video/shave-spit.mp4" poster="assets/video/shave-spit.jpg" muted loop playsinline preload="metadata" aria-label="The cook shaving chicken off the spit"></video><span class="card__tag">Fresh off the spit</span></figure>
+        <figure class="card card--red" style="--r:-3deg"><video src="assets/video/tray-pour.mp4" poster="assets/video/tray-pour.jpg" muted loop playsinline preload="metadata" aria-label="Cheese poured on a shawarma tray in front of the flames"></video><span class="card__tag">Loaded tray</span></figure>
+        <figure class="card" style="--r:7deg"><video src="assets/video/seekh-butter.mp4" poster="assets/video/seekh-butter.jpg" muted loop playsinline preload="metadata" aria-label="Butter poured over seekh kebabs on hummus"></video><span class="card__tag">Seekh on hummus</span></figure>
+        <figure class="card" style="--r:-6deg"><video src="assets/video/happy-crew.mp4" poster="assets/video/happy-crew.jpg" muted loop playsinline preload="metadata" aria-label="A happy customer tucking into seekh kebabs"></video><span class="card__tag">Happy crew</span></figure>
+        <div class="mascot" aria-hidden="true"><svg><use href="#spit-icon"/></svg><span data-outline="logo">312</span></div>
+      </div>
+
+      <ol class="list">
+        <li data-img="assets/ig/p2.jpg"><span class="list__n">01</span><span class="list__name">Cheese Lava Chicken Shawarma</span><span class="list__tag list__tag--hot">from ₹100</span></li>
+        <li data-img="assets/ig/p8.jpg"><span class="list__n">02</span><span class="list__name">Classic Chicken Shawarma Roll</span><span class="list__tag">Bestseller</span></li>
+        <li data-img="assets/ig/p1.jpg"><span class="list__n">03</span><span class="list__name">Shawarma Loaded Fries</span><span class="list__tag">Share it (or don't)</span></li>
+        <li data-img="assets/ig/p4.jpg"><span class="list__n">04</span><span class="list__name">Seekh Kebab on Hummus</span><span class="list__tag">Off the coals</span></li>
+        <li data-img="assets/ig/p9.jpg"><span class="list__n">05</span><span class="list__name">Chicken Tikka</span><span class="list__tag">Butter basted</span></li>
+        <li data-img="assets/ig/p10.jpg"><span class="list__n">06</span><span class="list__name">Hummus Platter</span><span class="list__tag">Creamy, garlicky</span></li>
+      </ol>
+      <img class="list__float" alt="" aria-hidden="true" />
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <svg class="marquee__edge marquee__edge--top" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 V30 C240,0 480,60 720,30 C960,0 1200,60 1440,30 V60Z"/></svg>
+      <div class="marquee__track"><div class="marquee__row">
+        <span>Shawarma</span><i>✦</i><span>Tikka</span><i>✦</i><span>Fries</span><i>✦</i><span>Hummus</span><i>✦</i><span>Rolls</span><i>✦</i><span>Cheese Lava</span><i>✦</i>
+      </div></div>
+      <svg class="marquee__edge marquee__edge--bot" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,0 V30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 V0Z"/></svg>
+    </div>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit">
+      <div class="visit__card">
+        <span class="sticker sticker--inline sticker--tilt" data-outline="sticker">Come hungry</span>
+        <h2 class="visit__title" data-split>Pull up<br/>to 312</h2>
+        <div class="visit__grid">
+          <div><h3>Where</h3><p>312 House, IC Colony<br/>Borivali West, Mumbai</p></div>
+          <div><h3>What</h3><p>Shawarma · Tikka · Fries<br/>Hummus · Rolls</p></div>
+          <div><h3>Crew</h3><p>5,000+ hungry people<br/>on Instagram</p></div>
+        </div>
+        <div class="visit__ctas">
+          <a class="btn btn--yellow" href="https://maps.app.goo.gl/47dCyFM7RQyU9Bik8" target="_blank" rel="noopener">Open in maps</a>
+          <a class="btn btn--ghost" href="https://www.instagram.com/312house0/" target="_blank" rel="noopener">@312house0</a>
+        </div>
+      </div>
+      <figure class="visit__photo" style="--r:4deg"><video src="assets/video/plate-pour.mp4" poster="assets/video/plate-pour.jpg" muted loop playsinline preload="metadata" aria-label="Cheese lava poured over a chicken shawarma platter"></video></figure>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__hindi">३१२ हाउस</div>
+    <div class="foot__word" data-outline="brand">312HOUSE</div>
+    <div class="foot__row">
+      <span>© 312 House, Borivali West</span>
+      <a href="https://www.instagram.com/312house0/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <!-- js/bundle.js is built from js/main.js + js/scene.js so the page also works when opened straight from disk -->
+  <script src="js/bundle.js?v=4"></script>
+  <script>
+    // safety net: never leave visitors stuck on the loader
+    setTimeout(function () {
+      var l = document.querySelector('.loader');
+      if (!l) return;
+      l.remove();
+      document.body.classList.remove('is-loading');
+      document.querySelectorAll('.c, .hero__brand, .sticker, .hero__copy, .hero__scroll, .nav').forEach(function (e) { e.style.opacity = 1; e.style.transform = ''; });
+    }, 12000);
+  </script>
+<div id="concept-label" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:calc(100vw - 24px);display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:rgba(20,18,16,.88);color:#fff;font:500 12px/1.3 system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25);backdrop-filter:blur(6px)"><span>Concept website for 312 Shawarma House. Not their official site.</span><a href="../" style="color:#ffd36b;text-decoration:underline;white-space:nowrap">All sites</a></div>
+</body>
+</html>
