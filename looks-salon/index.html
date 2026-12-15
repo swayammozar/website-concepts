@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looks Salon: worth a second look</title>
+<meta name="description" content="Hair, colour, skin, make-up and barbering at Looks Salon. Nine salons in Mumbai, 250 in all. Try a cut, colour and curl on screen, then call the salon nearest you.">
+<meta name="theme-color" content="#170305">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/melodrama.woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/looks.css?v=8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%235b0a12'/%3E%3Cpath d='M24 17h9v22h12v8H24z' fill='%23f2ddd2'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<style id="label-room">/* a slim strip for the concept label; everything pinned to the bottom of the screen moves up by its height */
+:root{--strip:30px}#concept-label{position:fixed;inset:auto 0 0;z-index:40;height:var(--strip);display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px;background:#170305;color:#cfa59a;font-size:12.5px;line-height:1;white-space:nowrap}#concept-label a{color:#f2ddd2;padding:9px 0}
+.hero__front{bottom:calc(clamp(22px,4svh,48px) + var(--strip))}.cast__cap,.cast__intro{margin-bottom:var(--strip)}.cast.tall .cast__cap{margin-bottom:0}.cast canvas{height:calc(100% - var(--strip))}
+.menu__in{padding-bottom:calc(clamp(24px,4svh,48px) + var(--strip))}.find__place,.find__map small{margin-bottom:var(--strip)}.end__fine{padding-bottom:calc(28px + var(--strip))}
+@media(min-width:861px){.menu__note,.yours{margin-bottom:var(--strip)}}
+@media(max-width:860px){:root{--strip:26px}#concept-label{font-size:11.5px}.beat,.yours{margin-bottom:calc(var(--strip) - 6px)}}</style>
+</head>
+<body>
+<a class="skip" href="#find">Skip to the salon finder</a>
+<div class="curtain" aria-hidden="true"><svg viewBox="0 0 150 59" data-logo></svg></div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Looks Salon, back to top"><svg viewBox="0 0 150 59" data-logo></svg></a>
+  <nav class="nav__links" aria-label="Sections"><a href="#yours">Try a look</a><a href="#services">Services</a><a href="#wedding">Weddings</a><a href="#rooms">The salons</a></nav>
+  <a class="btn btn--sm" href="#find">Find a salon</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="sr">Worth a second look</h1>
+    <div class="hero__back" aria-hidden="true"><span>Worth a</span></div>
+    <div class="hero__her" aria-hidden="true"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__front">
+      <p class="hero__word" aria-hidden="true"><span>second look</span></p>
+      <div class="hero__foot"><p>Hair, colour, skin and make-up at Looks Salon. Nine salons in Mumbai, 250 in all, since 1989.</p><div class="row"><a class="btn" href="#find">Find a salon</a><a class="link" href="#yours">Try a look first</a></div></div>
+    </div>
+  </section>
+
+  <section class="cast" data-cast aria-labelledby="cast-h">
+    <div class="cast__stage">
+      <canvas aria-hidden="true"></canvas>
+      <div class="cast__intro"><h2 id="cast-h">How do you want to walk out?</h2></div>
+      <div class="cast__cap"><h3>Blow-dry</h3><p>Big, soft and made to move.</p></div>
+      <div class="cast__cap"><h3>Soft curls</h3><p>Loose enough to look like you woke up with them.</p></div>
+      <div class="cast__cap"><h3>Pinned up</h3><p>For the dress that needs the neckline.</p></div>
+      <div class="cast__cap"><h3>Long layers</h3><p>All of the length, none of the weight.</p></div>
+      <div class="cast__cap"><h3>Bridal</h3><p>The one everybody remembers.</p></div>
+    </div>
+  </section>
+
+  <section class="head" data-head aria-label="One head of hair, cut, coloured and curled as you scroll">
+    <div class="head__stage">
+      <img class="head__still" alt="" hidden>
+      <canvas class="head__gl" aria-hidden="true"></canvas>
+      <div class="beat on" data-beat="0,.14"><h2>Run your fingers through it</h2><p>Go on, it’s only a screen. Then keep scrolling and we’ll do the rest.</p></div>
+      <div class="beat" data-beat=".17,.36"><h2>First, the cut</h2><p>A trim, a restyle or a very brave bob. Then a blow dry, an iron or rollers to finish.</p></div>
+      <div class="beat" data-beat=".40,.59"><h2>Then, the colour</h2><p>Global colour, highlights or a root touch up, with ammonia-free shades if you prefer them.</p></div>
+      <div class="beat" data-beat=".63,.80"><h2>Last, the texture</h2><p>Perming to wake it up. Keratin, smoothening or rebonding to calm it down.</p></div>
+      <div class="beat yours" data-beat=".85,1.01">
+        <h2>Your turn</h2>
+        <form class="pick" onsubmit="return false">
+          <fieldset><legend>Length</legend><div class="chips" data-pick="length"></div></fieldset>
+          <fieldset><legend>Texture</legend><div class="chips" data-pick="texture"></div></fieldset>
+          <fieldset><legend>Shade</legend><div class="dots" data-pick="shade"></div></fieldset>
+        </form>
+        <p class="yours__say" aria-live="polite"></p>
+        <div class="row"><button class="btn" type="button" data-save>Save a picture for your stylist</button><a class="link" href="#find">Take it to a salon</a></div>
+      </div>
+    </div>
+    <span class="head__anchor" id="yours"></span>
+  </section>
+
+  <section class="menu" id="services" data-menu>
+    <div class="menu__stage">
+      <div class="menu__film" aria-hidden="true"></div>
+      <div class="menu__in">
+        <h2>Everything,<br>under one roof</h2>
+        <ul class="menu__list"></ul>
+        <p class="menu__note">For ladies and gents. Prices vary by salon, so call the one you plan to visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wedding" id="wedding">
+    <video muted loop playsinline preload="none" poster="assets/film/bride.webp" data-src="assets/film/bride.mp4" data-auto aria-hidden="true"></video>
+    <div class="wedding__copy"><h2>Every eye<br>in the room</h2><p>Engagement, bridal and reception make-up, with hair, skin and nails under the same roof. Call the salon to hold your date.</p><a class="btn" href="#find">Find your wedding salon</a></div>
+  </section>
+
+  <section class="rooms" id="rooms" data-rooms>
+    <div class="rooms__stage">
+      <div class="rooms__track">
+        <div class="rooms__intro"><h2>No two<br>salons alike</h2><p>Every Looks gets its own room. These three are in Delhi and Greater Noida.</p></div>
+        <figure class="room room--a"><video muted loop playsinline preload="none" poster="assets/film/mblock.webp" data-src="assets/film/mblock.mp4" data-auto></video><figcaption><b>M Block, Connaught Place</b><span>Chandeliers, tall windows and leather barber chairs.</span></figcaption></figure>
+        <figure class="room room--b"><video muted loop playsinline preload="none" poster="assets/film/kspa.webp" data-src="assets/film/kspa.mp4" data-auto></video><figcaption><b>K Spa, Ambience Mall, Vasant Kunj</b><span>A Kérastase hair and scalp spa in deep red.</span></figcaption></figure>
+        <figure class="room room--c"><video muted loop playsinline preload="none" poster="assets/film/sunt.webp" data-src="assets/film/sunt.mp4" data-auto></video><figcaption><b>Sun Twilight, Greater Noida</b><span>Brass, painted murals and patterned tile over two floors.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chairs" data-chairs id="story">
+    <div class="chairs__stage">
+      <canvas class="chairs__gl" aria-hidden="true"></canvas>
+      <div class="chairs__copy">
+        <h2>It started with three chairs</h2>
+        <ol class="years">
+          <li data-beat="0,.16"><b>1989</b><span>Sanjay Dutta opens a three-seat barber shop in Karol Bagh, Delhi.</span></li>
+          <li data-beat=".16,.30"><b>1992</b><span>The first ladies’ salon opens its doors.</span></li>
+          <li data-beat=".30,.44"><b>2003</b><span>Defence Colony follows, one of the first unisex salons in India.</span></li>
+          <li data-beat=".44,.60"><b>2015</b><span>The academy starts training stylists, and Looks opens in Dubai.</span></li>
+          <li data-beat=".60,1.01"><b>2026</b><span>250 salons. One chair here for each.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="find__map"><canvas aria-hidden="true"></canvas><p class="find__place" aria-hidden="true"><b></b><span></span></p><small>Coastline © OpenStreetMap contributors</small></div>
+    <div class="find__side">
+      <h2>Find your chair</h2>
+      <div class="look" hidden><span class="look__sw"></span><p></p><button class="link" type="button" data-copy>Copy for my stylist</button></div>
+      <div class="find__bar">
+        <label class="field"><span>City, area or pin code</span><input id="q" type="search" autocomplete="off" placeholder="Try Juhu, Noida or 110001"></label>
+        <button class="link" type="button" data-near>Use my location</button>
+      </div>
+      <div class="cities" role="group" aria-label="Cities"></div>
+      <p class="find__msg" aria-live="polite"></p>
+      <ul class="list"></ul>
+      <button class="btn btn--line more" type="button" hidden>Show more salons</button>
+    </div>
+  </section>
+
+  <section class="points" id="points">
+    <div class="points__copy"><h2>Every visit pays a little back</h2><p>You earn 10 points for every ₹100 you spend, at any branch. Each point is worth ₹1 and lasts a year.</p>
+      <form class="calc" onsubmit="return false">
+        <label for="bill"><span>On a bill of</span><output id="billout" for="bill">₹3,000</output></label>
+        <input id="bill" type="range" min="500" max="15000" step="100" value="3000">
+        <p class="calc__out" aria-live="polite"></p>
+        <p class="note">Use them once you have 250, for up to half of a bill. Points are earned on services, before taxes.</p>
+      </form></div>
+    <video muted loop playsinline preload="none" poster="assets/film/style.webp" data-src="assets/film/style.mp4" data-auto aria-hidden="true"></video>
+  </section>
+</main>
+
+<footer class="end">
+  <img class="end__her" src="assets/film/red.webp" alt="" loading="lazy">
+  <div class="end__copy">
+    <h2>See you in the chair</h2>
+    <a class="end__tel" href="tel:180021256657">1800 212 LOOKS</a>
+    <p class="end__key">That’s 1800 212 56657 on your keypad.</p>
+    <div class="row"><a class="btn" href="#find">Find a salon</a><a class="link" href="https://www.instagram.com/looksunisexsalon/" target="_blank" rel="noopener">Follow on Instagram</a></div>
+  </div>
+  <p class="end__fine">Design concept, not the official Looks Salon website. Salon interiors from Looks Salon’s Instagram; people and treatments are stock footage from Pexels, not Looks staff or clients. Salon addresses, phone numbers and hours from lookssalon.in, read on 15 December 2026.</p>
+</footer>
+<div class="toast" role="status"></div>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="js/bundle.js?v=8"></script>
+<aside id="concept-label" aria-label="About this page"><span>Concept for Looks Salon. Not their official site.</span><a href="../">All sites</a></aside>
+</body>
+</html>
