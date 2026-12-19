@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Interior Maata. Trad-Mo homes, designed in Vadodara</title>
+<meta name="description" content="Interior Maata designs Trad-Mo homes across India: calm, modern rooms with carved teak, brass and a jhoola. Walk through a 3D home, try the furniture and plan your own room.">
+<meta name="theme-color" content="#500009">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Interior Maata. Half heirloom, half brand new.">
+<meta property="og:description" content="Walk through a Trad-Mo home in 3D, try the furniture and plan your own room.">
+<meta property="og:image" content="https://swayammozar.github.io/website-concepts/interior-maata/assets/share.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/rozha-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/maata.css?v=5">
+</head>
+<body>
+<a class="skip" href="#homes">Skip the film</a>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+  <clipPath id="arch" clipPathUnits="objectBoundingBox"><path id="archp" d="M0 1V0H1V1Z"/></clipPath>
+  <clipPath id="archA" clipPathUnits="objectBoundingBox"><path id="archa" d="M0 1V0H1V1Z"/></clipPath>
+</defs></svg>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#top" aria-label="Interior Maata, back to the top"><img src="assets/logo.webp" alt="" width="34" height="42"><span>Interior <b lang="hi">माता</b></span></a>
+  <nav aria-label="Main"><a href="#homes">Homes</a><a href="#shop">Shop</a><a href="#room">Make a room</a><a href="#studio">Studio</a><a href="#reels">Reels</a></nav>
+  <a class="btn small" href="https://wa.me/918866508378?text=Hi%20Interior%20Maata%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20my%20home." target="_blank" rel="noopener">WhatsApp us</a>
+</header>
+
+<main id="top">
+<section class="film" id="film" aria-label="A Trad-Mo home in 3D">
+  <div class="stage">
+    <canvas id="reel" width="1440" height="810" role="img" aria-label="A 3D living room with teak arches, an olive sofa and a brass-chained jhoola"></canvas>
+    <video id="build" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="open" id="open">
+      <h1>Half heirloom, <br><span>half brand</span> new.</h1>
+      <p>We design Trad-Mo homes. Calm, modern rooms with the jhoola, the brass and the carved teak you grew up around.</p>
+      <div class="acts"><a class="btn" href="#plan">Plan my home</a><button class="btn ghost" type="button" id="walk">Walk inside</button></div>
+    </div>
+    <p class="come" id="come">Come in. The jhoola is still swinging.</p>
+    <div class="dial" id="dial">
+      <p class="say" id="say" aria-live="polite"></p>
+      <div class="word">
+        <button class="t" type="button" data-to="-1">Trad</button>
+        <div class="track" id="track"><span class="hy" id="hy" role="slider" tabindex="0" aria-label="From traditional to modern" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Trad-Mo"><i></i></span></div>
+        <button class="m" type="button" data-to="1">Mo</button>
+      </div>
+      <p class="hint">Drag the hyphen</p>
+    </div>
+    <div class="load" id="load" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="homes" id="homes">
+  <div class="homes-in">
+    <div class="homes-l">
+      <h2>Homes people already live in</h2>
+      <div class="names" role="tablist" aria-label="Finished homes" id="names"></div>
+      <div class="about" id="about" role="tabpanel"></div>
+    </div>
+    <figure class="window" id="window"><div class="pane"><video id="homeA" muted loop playsinline preload="none"></video><video id="homeB" muted loop playsinline preload="none"></video></div></figure>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="shop-h"><h2>Take a piece home</h2><p>Spin it, check the size, then put it in a room.</p></div>
+  <div class="show">
+    <div class="turn" id="turn"><canvas id="piece" tabindex="0" aria-label="3D view of the piece. Drag or use the arrow keys to turn it."></canvas><span class="wait" id="pwait">Bringing it out…</span></div>
+    <div class="card" id="card" aria-live="polite"></div>
+  </div>
+  <div class="cats" id="cats" role="group" aria-label="Show"></div>
+  <div class="shelf" id="shelf" aria-label="Pieces"></div>
+  <p class="fine">Sample pieces, made for this concept. The studio will add its own range, prices and stock.</p>
+</section>
+
+<section class="room" id="room">
+  <div class="room-h"><h2>Now make a room</h2><p>Paint the walls, change the floor, drag the furniture about.</p></div>
+  <div class="set">
+    <div class="view" id="view"><picture><source media="(max-width:900px)" srcset="assets/room/still-t.webp"><img class="still" src="assets/room/still-w.webp" alt="" loading="lazy"></picture><canvas id="plan3d" tabindex="0" aria-label="Your 3D room. Drag a piece to move it, drag the empty floor to look around. With a piece selected, arrow keys move it, R turns it and Delete removes it."></canvas>
+      <span class="wait" id="rwait">Setting up the room…</span>
+      <div class="tools" id="tools" hidden><span id="tname"></span><button type="button" data-t="turn">Turn</button><button type="button" data-t="del">Remove</button></div>
+    </div>
+    <div class="panel">
+      <div class="row"><h3>Start from</h3><div class="opts" id="sets"></div></div>
+      <div class="row"><h3>Walls</h3><div class="opts sw" id="walls"></div></div>
+      <div class="row"><h3>Floor</h3><div class="opts fl" id="floors"></div></div>
+      <div class="row add"><h3>Add a piece</h3><div class="addl" id="addl"></div></div>
+      <div class="row end"><a class="btn" id="sendroom" href="#plan" target="_blank" rel="noopener">Send this room on WhatsApp</a><button class="btn ghost" type="button" id="snap">Save a picture</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="studio">
+  <figure class="her"><img src="assets/ananya.webp" width="909" height="1300" loading="lazy" alt="Ananyaa Bhattacharjee, founder of Interior Maata, smiling on a terrace with the city behind"></figure>
+  <div class="story">
+    <h2>She was meant to be an engineer</h2>
+    <p class="lead">Ananyaa Bhattacharjee grew up in Alipurduar, West Bengal, and trained in electrical engineering. Then she chose rooms.</p>
+    <p>She learned the trade in Kolkata and Mumbai. When family brought her to Vadodara she picked up a camera and started teaching people how to design their own homes. YouTube India gave her its NextUp award in 2018.</p>
+    <p>The studio opened in 2020 with a few interns in a small rented space. It now has more than 20 designers and has designed over 200 homes across India.</p>
+    <p class="links"><a href="https://www.youtube.com/c/interiormaata" target="_blank" rel="noopener">Watch on YouTube</a><a href="https://www.instagram.com/interiormaata/" target="_blank" rel="noopener">Follow on Instagram</a></p>
+  </div>
+</section>
+
+<section class="reels" id="reels">
+  <div class="reels-h"><h2>A minute with Ananyaa</h2><p>Short design lessons from <a href="https://www.instagram.com/interiormaata/reels/" target="_blank" rel="noopener">@interiormaata on Instagram</a>. Tap one to play it with sound.</p></div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="plan-l">
+    <h2>Tell us about your home</h2>
+    <p>Pick what fits. We’ll turn it into one WhatsApp message for the studio, and you press send.</p>
+  </div>
+  <form id="brief" class="brief">
+    <fieldset><legend>What do you need?</legend><div class="pick">
+      <label><input type="radio" name="what" value="interior design" checked><span>Interior design<small>Drawings, 3D and site management</small></span></label>
+      <label><input type="radio" name="what" value="architecture"><span>Architecture<small>Plans and site management</small></span></label>
+      <label><input type="radio" name="what" value="a complete build"><span>Complete build<small>Start to finish, done for you</small></span></label></div></fieldset>
+    <fieldset><legend>Which space?</legend><div class="pick tight" id="space"></div></fieldset>
+    <fieldset class="two"><label class="field">City<input name="city" autocomplete="address-level2" placeholder="Vadodara"></label><label class="field">Your name<input name="name" autocomplete="given-name"></label></fieldset>
+    <fieldset><legend>How Trad, how Mo?</legend><input type="range" name="mix" min="0" max="100" value="50" aria-label="From traditional to modern"><div class="ends"><span>Trad</span><output id="mixo">Right in the middle</output><span>Mo</span></div></fieldset>
+    <p class="msg" id="msg"></p>
+    <button class="btn" type="submit">Open WhatsApp with this message</button>
+  </form>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="big">Interior <span lang="hi">माता</span></p>
+    <address>4th Floor, Karamdham Complex,<br>near Akota Atithi Gruh, Akota, Vadodara<br><a href="https://maps.app.goo.gl/jeRd13E7QPZQiKZi9" target="_blank" rel="noopener">Open in Maps</a></address>
+    <p><a href="tel:08031406773">080 3140 6773</a><br><a href="mailto:consultancy@interiormaata.com">consultancy@interiormaata.com</a><br><a href="https://wa.me/918866508378" target="_blank" rel="noopener">WhatsApp</a></p>
+  </div>
+  <p class="fine">Design concept, not the official Interior Maata website. Home films are from Interior Maata’s own YouTube tours, and the reels are from its Instagram. The 3D room was built for this concept and is not a finished project. 3D furniture from Poly Haven (CC0) and made for this page.</p>
+</footer>
+<script type="module" src="js/dist/main.js?v=5"></script>
+</body>
+</html>
