@@ -4,27 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Interior Maata. Trad-Mo homes, designed in Vadodara</title>
-<meta name="description" content="Interior Maata designs Trad-Mo homes across India: calm, modern rooms with carved teak, brass and a jhoola. Walk through a 3D home, try the furniture and plan your own room.">
+<meta name="description" content="Interior Maata designs Trad-Mo homes across India: calm, modern rooms with carved teak, brass and a jhoola. Walk through a 3D home, see their finished rooms and turn the furniture round.">
 <meta name="theme-color" content="#500009">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Interior Maata. Half heirloom, half brand new.">
-<meta property="og:description" content="Walk through a Trad-Mo home in 3D, try the furniture and plan your own room.">
+<meta property="og:description" content="Walk through a Trad-Mo home in 3D, see their finished rooms and turn the furniture round.">
 <meta property="og:image" content="https://swayammozar.github.io/website-concepts/interior-maata/assets/share.jpg">
+<script>if(matchMedia('(pointer:coarse)').matches||innerWidth<=900||innerWidth/innerHeight<.9)document.documentElement.classList.add('light')</script>
 <link rel="icon" href="assets/favicon.png">
 <link rel="preload" href="fonts/rozha-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/maata.css?v=9">
+<link rel="stylesheet" href="css/maata.css?v=20">
 </head>
 <body>
 <a class="skip" href="#homes">Skip the film</a>
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
-  <clipPath id="arch" clipPathUnits="objectBoundingBox"><path id="archp" d="M0 1V0H1V1Z"/></clipPath>
   <clipPath id="archA" clipPathUnits="objectBoundingBox"><path id="archa" d="M0 1V0H1V1Z"/></clipPath>
 </defs></svg>
 
 <header class="bar" id="bar">
   <a class="mark" href="#top" aria-label="Interior Maata, back to the top"><img src="assets/logo.webp" alt="" width="34" height="42"><span>Interior <b lang="hi">माता</b></span></a>
-  <nav aria-label="Main"><a href="#homes">Homes</a><a href="#shop">Shop</a><a href="#room">Make a room</a><a href="#studio">Studio</a><a href="#reels">Reels</a></nav>
+  <nav aria-label="Main"><a href="#homes">Homes</a><a href="#rooms">Rooms</a><a href="#shop">Shop</a><a href="#studio">Studio</a><a href="#reels">Reels</a></nav>
   <a class="btn small" href="https://wa.me/918866508378?text=Hi%20Interior%20Maata%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20my%20home." target="_blank" rel="noopener">WhatsApp us</a>
 </header>
 
@@ -52,6 +52,7 @@
     <div class="load" id="load" aria-hidden="true"><i></i></div>
   </div>
 </section>
+<section class="walkin" id="walkin" aria-label="Inside the room" hidden></section>
 
 <section class="homes" id="homes">
   <div class="homes-in">
@@ -60,12 +61,17 @@
       <div class="names" role="tablist" aria-label="Finished homes" id="names"></div>
       <div class="about" id="about" role="tabpanel"></div>
     </div>
-    <figure class="window" id="window"><div class="pane"><video id="homeA" muted loop playsinline preload="none"></video><video id="homeB" muted loop playsinline preload="none"></video></div></figure>
+    <figure class="window" id="window"><div class="pane"><video id="homeA" muted loop playsinline preload="none"></video><video id="homeB" muted loop playsinline preload="none"></video></div><svg class="frame" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><linearGradient id="teak"><stop stop-color="#7a4526"/><stop offset=".45" stop-color="#5b3019"/><stop offset="1" stop-color="#82502f"/></linearGradient><path id="wall" fill-rule="evenodd" fill="#e5e7dc"/><path id="wood" fill-rule="evenodd" fill="url(#teak)"/></svg></figure>
   </div>
 </section>
 
+<section class="reels rooms" id="rooms">
+  <div class="reels-h"><h2>Rooms from our reels</h2><p>Finished work from <a href="https://www.instagram.com/interior_maata_studio/reels/" target="_blank" rel="noopener">@interior_maata_studio</a>. Tap one for sound.</p></div>
+  <div class="strip" data-row="rooms" tabindex="0" aria-label="Finished rooms"></div>
+</section>
+
 <section class="shop" id="shop">
-  <div class="shop-h"><h2>Take a piece home</h2><p>Spin it, check the size, then put it in a room.</p></div>
+  <div class="shop-h"><h2>Take a piece home</h2><p>Turn it round, check the size, then ask for the price.</p></div>
   <div class="show">
     <div class="turn" id="turn"><img class="still" src="assets/pieces/jhoola.webp" alt=""><canvas id="piece" tabindex="0" aria-label="3D view of the piece. Drag or use the arrow keys to turn it."></canvas><span class="wait" id="pwait">Bringing it out…</span></div>
     <div class="card" id="card" aria-live="polite"></div>
@@ -73,23 +79,6 @@
   <div class="cats" id="cats" role="group" aria-label="Show"></div>
   <div class="shelf" id="shelf" aria-label="Pieces"></div>
   <p class="fine">Sample pieces, made for this concept. The studio will add its own range, prices and stock.</p>
-</section>
-
-<section class="room" id="room">
-  <div class="room-h"><h2>Now make a room</h2><p>Paint the walls, change the floor, drag the furniture about.</p></div>
-  <div class="set">
-    <div class="view" id="view"><picture><source media="(max-width:900px)" srcset="assets/room/still-t.webp"><img class="still" src="assets/room/still-w.webp" alt="" loading="lazy"></picture><canvas id="plan3d" tabindex="0" aria-label="Your 3D room. Drag a piece to move it, drag the empty floor to look around. With a piece selected, arrow keys move it, R turns it and Delete removes it."></canvas>
-      <span class="wait" id="rwait">Setting up the room…</span>
-      <div class="tools" id="tools" hidden><span id="tname"></span><button type="button" data-t="turn">Turn</button><button type="button" data-t="del">Remove</button></div>
-    </div>
-    <div class="panel">
-      <div class="row"><h3>Start from</h3><div class="opts" id="sets"></div></div>
-      <div class="row"><h3>Walls</h3><div class="opts sw" id="walls"></div></div>
-      <div class="row"><h3>Floor</h3><div class="opts fl" id="floors"></div></div>
-      <div class="row add"><h3>Add a piece</h3><div class="addl" id="addl"></div></div>
-      <div class="row end"><a class="btn" id="sendroom" href="#plan" target="_blank" rel="noopener">Send this room on WhatsApp</a><button class="btn ghost" type="button" id="snap">Save a picture</button></div>
-    </div>
-  </div>
 </section>
 
 <section class="studio" id="studio">
@@ -104,8 +93,8 @@
 </section>
 
 <section class="reels" id="reels">
-  <div class="reels-h"><h2>A minute with Ananyaa</h2><p>Short design lessons from <a href="https://www.instagram.com/interiormaata/reels/" target="_blank" rel="noopener">@interiormaata on Instagram</a>. Tap one to play it with sound.</p></div>
-  <div class="strip" id="strip"></div>
+  <div class="reels-h"><h2>A minute with Ananyaa</h2><p>Short design lessons from <a href="https://www.instagram.com/interiormaata/reels/" target="_blank" rel="noopener">@interiormaata</a>. Tap one for sound.</p></div>
+  <div class="strip" data-row="talks" tabindex="0" aria-label="Short design lessons"></div>
 </section>
 
 <section class="plan" id="plan">
@@ -133,8 +122,8 @@
     <address>4th Floor, Karamdham Complex,<br>near Akota Atithi Gruh, Akota, Vadodara<br><a href="https://maps.app.goo.gl/jeRd13E7QPZQiKZi9" target="_blank" rel="noopener">Open in Maps</a></address>
     <p><a href="tel:08031406773">080 3140 6773</a><br><a href="mailto:consultancy@interiormaata.com">consultancy@interiormaata.com</a><br><a href="https://wa.me/918866508378" target="_blank" rel="noopener">WhatsApp</a></p>
   </div>
-  <p class="fine">Design concept, not the official Interior Maata website. Home films are from Interior Maata’s own YouTube tours, and the reels are from its Instagram. The 3D room was built for this concept and is not a finished project. 3D furniture from Poly Haven (CC0) and made for this page.</p>
+  <p class="fine">Design concept, not the official Interior Maata website. Home films are from Interior Maata’s own YouTube tours, and the reels are from its Instagram. The 3D room at the top was built for this concept and is not a finished project. 3D furniture from Poly Haven (CC0) and made for this page.</p>
 </footer>
-<script type="module" src="js/dist/main.js?v=9"></script>
+<script type="module" src="js/dist/main.js?v=20"></script>
 </body>
 </html>
