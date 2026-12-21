@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jena M Designs. Interior design and 3D renderings, San Antonio</title>
+<meta name="description" content="Jena M Designs draws, models and renders your real rooms, so you can see your home before you build it. Based in San Antonio, working with homes anywhere.">
+<meta name="theme-color" content="#eef0e9">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="See your home before you build it">
+<meta property="og:description" content="Interior design and 3D renderings by Jena M Designs, San Antonio.">
+<meta property="og:image" content="https://swayammozar.github.io/website-concepts/jena-m-designs/assets/share.jpg">
+<script>if(matchMedia('(pointer:coarse)').matches||innerWidth<=900||innerWidth/innerHeight<.95)document.documentElement.classList.add('tall')</script>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/caslon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/jena.css?v=4">
+</head>
+<body>
+<a class="skip" href="#wall">Skip the film</a>
+<header class="bar" id="bar">
+  <a class="mark" href="#top" aria-label="Jena M Designs, back to the top"><img src="assets/logo.webp" width="560" height="139" alt="Jena M Designs"></a>
+  <nav aria-label="Main"><a href="#rooms">Rooms</a><a href="#change">Try a color</a><a href="#diy">Reels</a><a href="#jena">About</a><a href="#how">Pricing</a></nav>
+  <a class="btn" href="#start">Start a project</a>
+</header>
+
+<main id="top">
+<section class="film" id="film" aria-label="A kitchen, from drawing to finished room">
+  <div class="stage" id="stage">
+    <canvas id="reel" width="1600" height="900" role="img" aria-label="A kitchen wall drawn in pencil becomes a white model, then a finished kitchen with painted cabinets, marble and a garden window"></canvas>
+    <div class="open" id="open">
+      <h1>See your home before you build it</h1>
+      <p>Jena M Designs draws, models and renders your real rooms, down to the drawer pulls, so every choice is made before anything is ordered.</p>
+      <div class="acts"><a class="btn" href="#start">Start a project</a><button class="btn line" type="button" id="watch">Watch it take shape</button></div>
+    </div>
+    <p class="tag" id="cap" aria-live="polite"></p>
+    <div class="tape" id="tape" aria-hidden="true"><div class="rule" id="rule"></div><i></i></div>
+  </div>
+</section>
+
+<section class="wall" id="wall">
+  <div class="head"><h2>One wall, three ways</h2><p>This is one of Jena’s own designs. Drag the two handles to move between the measured elevation, the 3D model and the finished rendering.</p></div>
+  <div class="three" id="three" style="--a:33%;--b:67%">
+    <picture><source media="(max-width:900px)" srcset="assets/wall/3-s.webp"><img src="assets/wall/3.webp" width="1581" height="995" alt="Finished rendering of a cabinet wall in soft putty paint with brass latches, marble and an arched doorway" loading="lazy"></picture>
+    <picture><source media="(max-width:900px)" srcset="assets/wall/2-s.webp"><img class="m" src="assets/wall/2.webp" width="1581" height="995" alt="" loading="lazy"></picture>
+    <picture><source media="(max-width:900px)" srcset="assets/wall/1-s.webp"><img class="d" src="assets/wall/1.webp" width="1581" height="995" alt="" loading="lazy"></picture>
+    <span class="tag t1">Elevation</span><span class="tag t2">3D model</span><span class="tag t3">Rendering</span>
+    <button class="grip ga" type="button" role="slider" aria-label="Edge between elevation and model" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33"></button>
+    <button class="grip gb" type="button" role="slider" aria-label="Edge between model and rendering" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67"></button>
+  </div>
+</section>
+
+<section class="board" id="board">
+  <div class="b-l">
+    <h2>Every piece in the picture is one you can buy</h2>
+    <p>The navy chair, the caramel desk chair, the plaid at the window. Jena picks them with your taste and budget in mind, shows them together, and sends you the links.</p>
+    <h3>What you’re handed at the end</h3>
+    <ul><li>Realistic renderings of your own rooms</li><li>Detailed elevations, with exact measurements for your builder</li><li>A complete spec sheet</li><li>Shoppable links for every selection</li></ul>
+  </div>
+  <div class="b-r"><picture><source media="(max-width:900px)" srcset="assets/rooms/office-s.webp"><img class="room" src="assets/rooms/office.webp" width="1250" height="1034" loading="lazy" alt="Rendering of a home office with oxblood cabinetry, plaid curtains, a caramel leather desk chair and a navy armchair"></picture><picture><source media="(max-width:900px)" srcset="assets/rooms/office-board-s.webp"><img class="sheet" src="assets/rooms/office-board.webp" width="900" height="1600" loading="lazy" alt="The selection board for the same office: plaid curtain, navy chair, leather desk chair, brass lamp, desk and cabinet paint"></picture></div>
+</section>
+
+<section class="change" id="change">
+  <div class="look" id="look"><img id="la" src="assets/paint/w-putty-marble.webp" alt="" loading="lazy"><img id="lb" alt=""></div>
+  <div class="c-t"><h2>Change your mind here, not on site</h2><p>Swapping a cabinet color takes a moment on a screen. After it’s been ordered, it doesn’t. Try a few on this kitchen.</p></div>
+  <div class="dock">
+    <div role="group" aria-label="Cabinet paint"><h3>Cabinets</h3><div class="sw" id="paints"></div></div>
+    <div role="group" aria-label="Floor"><h3>Floor</h3><div class="sw" id="floors"></div></div>
+  </div>
+</section>
+
+<section class="rooms" id="rooms">
+  <div class="pin">
+    <div class="track" id="rtrack">
+      <div class="r-h"><h2>A few of Jena’s rooms</h2><p>Kitchens, mudrooms, a powder room with a lot of personality.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="diy" id="diy">
+  <div class="head"><h2>First, she did it all herself</h2><p>Before she designed for clients, Jena shared her own house with nearly 200,000 followers: painting the cabinets, laying out the floors, rescuing the furniture. Drag to see what changed.</p></div>
+  <div class="bas" id="bas"></div>
+  <div class="strip-h"><h3>Watch her do it</h3><p><a href="https://www.instagram.com/jenamroach/reels/" target="_blank" rel="noopener">More on Instagram</a></p></div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Reels"></div>
+</section>
+
+<section class="jena" id="jena">
+  <figure><picture><source media="(max-width:900px)" srcset="assets/rooms/jena-s.webp"><img src="assets/rooms/jena.webp" width="1400" height="1843" loading="lazy" alt="Jena, founder of Jena M Designs, smiling with her arms crossed in front of botanical wallpaper"></picture></figure>
+  <div>
+    <blockquote>“I was the kid rearranging furniture in her bedroom for fun.”</blockquote>
+    <p>Years later that instinct became a DIY account, then a design studio. Jena works from San Antonio with clients near and far, on full rooms, renovations, new builds and virtual projects.</p>
+    <p>She still believes the same thing: our homes shape how we live, so they’re worth getting right.</p>
+  </div>
+</section>
+
+<section class="words" id="words" aria-label="What clients say">
+  <figure class="q1"><blockquote>“Jena’s creativity, attention to detail, and ability to blend style with practicality truly exceeded my expectations!”</blockquote><figcaption>Angie F.</figcaption></figure>
+  <figure><blockquote>“She heard me out, quickly pivoted when problems arose with my funky space, and stayed within the budget that I gave her.”</blockquote><figcaption>Jaclyn D.</figcaption></figure>
+  <figure><blockquote>“Jena did an amazing job at helping envision what I wanted for my half bathroom and laundry room and did an even more amazing job making it come to fruition!”</blockquote><figcaption>Marie B.</figcaption></figure>
+</section>
+
+<section class="how" id="how">
+  <div class="price"><h2>Single rooms start at <b>$1,500</b></h2><p>The fee depends on the size of the project. Most people design several rooms at once, so the house feels like one home.</p></div>
+  <ol>
+    <li><h3>You talk, she listens</h3><p>A questionnaire, your inspiration, and a kickoff meeting about how you live and what you want to spend.</p></li>
+    <li><h3>Your room is built in 3D</h3><p>From your real measurements, in professional architectural software. Not AI guesses.</p></li>
+    <li><h3>You see it finished</h3><p>Realistic renderings, with every selection in place. You review it and ask for changes before anything moves ahead.</p></li>
+    <li><h3>Your builder gets the plan</h3><p>Elevations, measurements, a spec sheet and the links, ready to hand over.</p></li>
+  </ol>
+  <div class="faq">
+    <details><summary>Do I have to live in San Antonio?</summary><p>No. Jena meets people in person in San Antonio, and designs virtually for homes across the country. Accurate measurements and photographs are enough to start.</p></details>
+    <details><summary>I’m building from scratch. When should I call?</summary><p>The earlier, the better. Before construction begins there’s still time to change layouts, cabinetry and lighting on paper.</p></details>
+    <details><summary>Can my contractor use the drawings?</summary><p>Yes. They get elevations, cabinet dimensions and product specifications where they apply. These support your architect’s plans and construction documents. They don’t replace them.</p></details>
+    <details><summary>How long does it take?</summary><p>It depends on how many rooms you’re doing. Jena agrees the timeline and the revision process with you before starting.</p></details>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div class="s-h"><h2>Tell Jena about your house</h2><p>Fill in what you know. It becomes an email to Jena, which you can read before you send it. She replies within 1–2 business days.</p></div>
+  <form id="form">
+    <div class="row"><label>Your name<input name="name" autocomplete="name"></label><label>City and state<input name="where" autocomplete="address-level2" placeholder="San Antonio, TX"></label></div>
+    <fieldset><legend>What are you doing?</legend><div class="pick" id="kind"></div></fieldset>
+    <fieldset><legend>Which rooms?</legend><div class="pick" id="which"></div></fieldset>
+    <fieldset><legend>Where are you up to?</legend><div class="pick" id="stagep"></div></fieldset>
+    <label>Budget for the project, if you have one<input name="budget" inputmode="text" placeholder="Not counting the design fee"></label>
+    <div class="letter" id="letter" aria-live="polite"></div>
+    <button class="btn" type="submit">Open this in my email</button>
+  </form>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/logo.webp" width="560" height="139" alt="Jena M Designs" loading="lazy">
+  <p>San Antonio and beyond<br><a href="mailto:jenamroach@gmail.com">jenamroach@gmail.com</a><br><a href="https://www.instagram.com/jenamroach/" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.jenamdesigns.com/" target="_blank" rel="noopener">current website</a></p>
+  <p class="fine">Design concept, not the official Jena M Designs website. The kitchen in the opening film and the color tool was modelled for this concept, using some CC0 models from Poly Haven. All other rooms, boards, videos, portraits and client words are Jena’s, from her website and Instagram.</p>
+</footer>
+<script type="module" src="js/dist/main.js?v=4"></script>
+</body>
+</html>
