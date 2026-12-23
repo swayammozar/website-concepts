@@ -113,13 +113,19 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;bo
  .words{grid-template-columns:1fr}.faq{columns:1}.row{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.start .btn{justify-self:stretch}
 }
 /* phones and tablets: the film is one video that chases the scroll */
-.tall .film{height:480vh}.tall .stage video{background:var(--paper)}
+html:not(.tall) .hold,html:not(.tall) .wipe,.take[hidden],.take [hidden]{display:none}
+.tall .film{height:auto}.tall .stage{position:relative;top:auto}.tall .stage canvas,.tall .stage .tape,.tall .stage #cap{display:none}
+.hold img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+/* the pencil: a sheet of paper slides off the finished drawing, once */
+.wipe{position:absolute;top:0;bottom:0;left:-34%;width:135%;background:linear-gradient(90deg,transparent,var(--paper) 24%);animation:wipe 1.7s .25s cubic-bezier(.45,.1,.4,1) both}@keyframes wipe{to{transform:translate3d(101%,0,0)}}
+.take{scroll-margin-top:-64px;position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--paper);contain:layout paint}
+.take video,.take .slide{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0}.take video.on{opacity:1}.take .slide{transition:opacity .8s}.take .slide.on{opacity:1}
+.take #cap{bottom:34px;transition:none}.take #again{position:absolute;right:20px;top:20px;min-height:46px}
 @media(max-width:900px),(max-aspect-ratio:95/100){
  .open{left:20px;right:20px;top:76px;transform:none;width:auto}.open h1{font-size:min(15.4vw,9.4svh,7rem)}.open p{margin:14px 0 18px;font-size:1.05rem;line-height:1.45;max-width:30em}.open .btn{padding:8px 15px;min-height:48px;flex:none}.acts{gap:8px}
  #cap{left:20px;bottom:72px}.rule{--in:15px}.rule b{transform:translateX(34px)}
 }
-@media(prefers-reduced-motion:reduce){.film,.tall .film{height:260vh}*{transition-duration:.01ms!important}}
+@media(prefers-reduced-motion:reduce){.film{height:260vh}.tall .film{height:auto}*{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
 @media(min-width:901px) and (max-width:1300px) and (min-aspect-ratio:95/100){.open{width:27vw}.open h1{font-size:4.9vw}.open p{font-size:1rem;max-width:25vw;margin:18px 0 22px}.open .btn{min-height:46px;padding:6px 16px}}
-.stage .stand{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none;transition:opacity .25s}
 @media(max-width:900px) and (max-height:730px){.open{top:64px}.open h1{font-size:12.2vw}.open p{font-size:.98rem;margin:10px 0 12px;line-height:1.38}.open .btn{min-height:44px;padding:6px 12px;font-size:.98rem}}
 picture{display:contents}

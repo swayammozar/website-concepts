@@ -14,7 +14,7 @@
 <link rel="icon" href="assets/favicon.png">
 <link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/caslon.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/jena.css?v=4">
+<link rel="stylesheet" href="css/jena.css?v=5">
 </head>
 <body>
 <a class="skip" href="#wall">Skip the film</a>
@@ -27,6 +27,7 @@
 <main id="top">
 <section class="film" id="film" aria-label="A kitchen, from drawing to finished room">
   <div class="stage" id="stage">
+    <picture class="hold"><source media="(pointer:coarse) and (min-aspect-ratio:105/100)" srcset="assets/film/w-0.webp"><source media="(pointer:coarse),(max-width:900px),(max-aspect-ratio:95/100)" srcset="assets/film/t-0.webp"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" fetchpriority="high"></picture><i class="wipe"></i>
     <canvas id="reel" width="1600" height="900" role="img" aria-label="A kitchen wall drawn in pencil becomes a white model, then a finished kitchen with painted cabinets, marble and a garden window"></canvas>
     <div class="open" id="open">
       <h1>See your home before you build it</h1>
@@ -37,6 +38,7 @@
     <div class="tape" id="tape" aria-hidden="true"><div class="rule" id="rule"></div><i></i></div>
   </div>
 </section>
+<section class="take" id="take" aria-label="The drawing becomes a finished kitchen" hidden><picture class="hold"><source media="(pointer:coarse) and (min-aspect-ratio:105/100)" srcset="assets/film/w-0.webp"><source media="(pointer:coarse),(max-width:900px),(max-aspect-ratio:95/100)" srcset="assets/film/t-0.webp"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></picture><button class="btn" type="button" id="again" hidden>Play it again</button></section>
 
 <section class="wall" id="wall">
   <div class="head"><h2>One wall, three ways</h2><p>This is one of Jena’s own designs. Drag the two handles to move between the measured elevation, the 3D model and the finished rendering.</p></div>
@@ -134,6 +136,6 @@
   <p>San Antonio and beyond<br><a href="mailto:jenamroach@gmail.com">jenamroach@gmail.com</a><br><a href="https://www.instagram.com/jenamroach/" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.jenamdesigns.com/" target="_blank" rel="noopener">current website</a></p>
   <p class="fine">Design concept, not the official Jena M Designs website. The kitchen in the opening film and the color tool was modelled for this concept, using some CC0 models from Poly Haven. All other rooms, boards, videos, portraits and client words are Jena’s, from her website and Instagram.</p>
 </footer>
-<script type="module" src="js/dist/main.js?v=4"></script>
+<script type="module" src="js/dist/main.js?v=5"></script>
 </body>
 </html>
